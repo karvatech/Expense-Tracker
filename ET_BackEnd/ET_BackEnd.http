@@ -1,0 +1,6 @@
+@ET_BackEnd_HostAddress = http://localhost:5084
+
+GET {{ET_BackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
